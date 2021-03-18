@@ -1,5 +1,3 @@
-Welcome to the hdf5 wiki!
-
 # Install HDF5 from GitHub Repository
 
 ## Windows
