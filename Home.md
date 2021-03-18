@@ -16,6 +16,7 @@ Welcome to the hdf5 wiki!
 2. cd build
 3. cmake ..
 
-### Build and Test
-1. cmake --build .
-2. ctest -C Debug -VV
+### Build, Test, and Install
+1. cmake --build . --config Release
+2. ctest -C Release -VV
+3. cmake -DCMAKE_INSTALL_PREFIX=/usr -P cmake_install.cmake
