@@ -1,0 +1,1 @@
+You can't select [mpich mpirun](https://github.com/open-mpi/ompi/issues/8301#issuecomment-1518685239).
