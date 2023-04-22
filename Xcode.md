@@ -3,8 +3,10 @@
 Pick either shared or static. You can't have [both](https://github.com/HDFGroup/hdf5/issues/2791) in Xcode.
 
 ```console
-$cmake -G Xcode  -DCMAKE_BUILD_TYPE:STRING=Debug -DBUILD_SHARED_LIBS:BOOL=OFF .. # static
-$cmake -G Xcode  -DCMAKE_BUILD_TYPE:STRING=Debug -DBUILD_SHARED_LIBS:BOOL=ON -DBUILD_STATIC_LIBS:BOOL=OFF .. #shared
+# static
+cmake -G Xcode  -DCMAKE_BUILD_TYPE:STRING=Debug -DBUILD_SHARED_LIBS:BOOL=OFF ..
+# shared
+cmake -G Xcode  -DCMAKE_BUILD_TYPE:STRING=Debug -DBUILD_SHARED_LIBS:BOOL=ON -DBUILD_STATIC_LIBS:BOOL=OFF .. 
 ```
 
 # Parallel
