@@ -1,5 +1,7 @@
 # Install HDF5 from GitHub Repository
 
+Do not turn off `HDF5_GENERATE_HEADERS` and `HDF5_ENABLE_DEPRECATED_SYMBOLS`.
+
 ## Windows
 1. Install [Perl](https://strawberryperl.com/).
 2. Install CMake.
