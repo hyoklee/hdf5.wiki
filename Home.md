@@ -17,6 +17,9 @@ Do not turn off `HDF5_GENERATE_HEADERS` and `HDF5_ENABLE_DEPRECATED_SYMBOLS`.
 3. cmake ..
 
 #### Intel OneAPI
+
+2023-07-18: Enabling Fortran will fail.
+
 1. cmake -DHDF5_ENABLE_Z_LIB_SUPPORT:BOOL=OFF  -DCMAKE_C_COMPILER="C:\Program Files (x86)\Intel\oneAPI\compiler\latest\windows\bin\icx.exe" -DCMAKE_CXX_COMPILER="C:\Program Files (x86)\Intel\oneAPI\compiler\latest\windows\bin\icx.exe" -DCMAKE_Fortran_COMPILER="C:\Program Files (x86)\Intel\oneAPI\compiler\latest\windows\bin\ifx.exe" -DHDF5_ENABLE_PARALLEL:BOOL=ON -DHDF5_BUILD_FORTRAN:BOOL=ON ..
 
 ### Build, Test, and Install
