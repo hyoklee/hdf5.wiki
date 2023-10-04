@@ -12,10 +12,25 @@ Follow OpenBSD convention
 * mac
 * win
 
-# Options
+# build
+
+* auto
+* cmake
+* ninja
+* xcode
+
+# compiler
+
+* aocc
+* icc
+* icx
+* nvhpc
+
+# options
 
 * d = debug
 * f = Fortran
 * p = parallel
+* s3 = read-only s3 vfd
 * sf = sub-filing
 * ts = thread-safe
