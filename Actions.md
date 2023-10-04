@@ -9,7 +9,7 @@ Follow OpenBSD convention
 # os
 
 * linux
-* mac
+* mac(-13)
 * win
 
 # build
