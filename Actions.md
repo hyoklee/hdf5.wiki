@@ -26,7 +26,7 @@ cmake is default.
 gcc is default.
 
 * aocc
-* gcc-arm64: cross-compiler
+* gcc_arm64: cross-compiler
 * clang(1(5|6|7))
 * icc
 * icx
