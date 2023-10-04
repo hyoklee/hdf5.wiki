@@ -7,12 +7,14 @@ arch-os-build-compiler-options
 Follow OpenBSD convention
 
 # os
+linux is default.
 
 * linux
 * mac(13)
 * win
 
 # build
+cmake is default.
 
 * auto
 * cmake
@@ -21,8 +23,10 @@ Follow OpenBSD convention
 * xcode
 
 # compiler
+gcc is default.
 
 * aocc
+* arm64-gcc
 * clang(1(5|6|7))
 * icc
 * icx
@@ -34,6 +38,7 @@ Follow OpenBSD convention
 * f = Fortran
 * mpich = MPICH
 * ompi = Open MPI
+* p = parallel for HPC toolkits such as NVHPC / oneAPI
 * s3 = read-only s3 vfd
 * sf = sub-filing
 * ts = thread-safe
