@@ -9,7 +9,7 @@ Follow OpenBSD convention
 # os
 
 * linux
-* mac(-13)
+* mac(13)
 * win
 
 # build
@@ -17,6 +17,7 @@ Follow OpenBSD convention
 * auto
 * cmake
 * ninja
+* spack
 * xcode
 
 # compiler
