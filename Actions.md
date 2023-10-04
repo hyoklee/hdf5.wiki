@@ -22,6 +22,7 @@ Follow OpenBSD convention
 # compiler
 
 * aocc
+* clang(1(5|6|7))
 * icc
 * icx
 * nvhpc
@@ -30,7 +31,8 @@ Follow OpenBSD convention
 
 * d = debug
 * f = Fortran
-* p = parallel
+* mpich = MPICH
+* ompi = Open MPI
 * s3 = read-only s3 vfd
 * sf = sub-filing
 * ts = thread-safe
