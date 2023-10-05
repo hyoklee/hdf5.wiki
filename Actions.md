@@ -4,7 +4,8 @@ arch-os-build-compiler-options
 
 # arch
 
-Follow OpenBSD convention
+Follow OpenBSD convention.
+amd64 is default.
 
 # os
 linux is default.
