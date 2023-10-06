@@ -8,7 +8,7 @@ Follow OpenBSD convention.
 amd64 is default.
 
 # os
-obsd (OpenBSD) is default.
+OpenBSD (obsd) is default.
 
 * linux
 * mac(13)
