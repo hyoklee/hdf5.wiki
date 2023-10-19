@@ -1,7 +1,7 @@
 # ZLIB
 
 1. `brew install zlib`
-2. Add the following in line 102.
+2. Add the following in line 102 of `CMakeFilters.cmake`.
 ```
   find_package (ZLIB)
   if (ZLIB_FOUND)
