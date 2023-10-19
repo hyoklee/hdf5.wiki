@@ -36,6 +36,7 @@ gcc is default.
 
 # options
 
+* cpp = C++
 * d = debug
 * f = Fortran
 * h5py
