@@ -37,12 +37,13 @@ gcc is default.
 # options
 
 * cpp = C++
-* d = debug
+* d = debug (release is default)
 * f = Fortran
 * h5py
 * mpich = MPICH
 * ompi = Open MPI
 * p = parallel for HPC toolkits such as NVHPC / oneAPI
 * s3 = read-only s3 vfd
+* sh = build shared
 * sf = sub-filing
 * ts = thread-safe
