@@ -43,6 +43,7 @@ gcc is default.
 * mpich = MPICH
 * ompi = Open MPI
 * p = parallel for HPC toolkits such as NVHPC / oneAPI
+* r = release (default)
 * s3 = read-only s3 vfd
 * sh = build shared
 * sf = sub-filing
