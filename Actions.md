@@ -10,8 +10,9 @@ amd64 is default.
 # os
 OpenBSD (obsd) is default.
 
-* linux
+* lin
 * mac(13)
+* msys2
 * obsd
 * win
 
