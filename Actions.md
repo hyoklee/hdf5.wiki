@@ -40,6 +40,7 @@ gcc is default.
 * cpp = C++
 * d = debug (release is default)
 * f = Fortran
+* h = high level
 * h5py
 * j = Java
 * mpich = MPICH
