@@ -41,6 +41,7 @@ gcc is default.
 * d = debug (release is default)
 * f = Fortran
 * h5py
+* j = Java
 * mpich = MPICH
 * ompi = Open MPI
 * p = parallel for HPC toolkits such as NVHPC / oneAPI
