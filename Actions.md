@@ -3,15 +3,17 @@
 arch-os-build-compiler-options
 
 # arch
-
 Follow OpenBSD convention.
 amd64 is default.
+
+* amd64
+* i386
 
 # os
 OpenBSD (obsd) is default.
 
 * lin
-* mac(13)
+* mac(1(3|4))
 * msys2
 * obsd
 * win
