@@ -7,6 +7,7 @@ Follow OpenBSD convention.
 amd64 is default.
 
 * amd64
+* arm64
 * i386
 * powerpc64
 
