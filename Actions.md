@@ -41,6 +41,7 @@ gcc is default.
 
 # options
 
+* cd = CDash (continue on error and submit result)
 * cpp = C++
 * d = debug (release is default)
 * f = Fortran
