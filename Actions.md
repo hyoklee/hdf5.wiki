@@ -9,7 +9,7 @@ amd64 is default.
 * amd64
 * arm64
 * i386
-* powerpc64
+* powerpc64(le)
 
 # os
 OpenBSD (obsd) is default.
