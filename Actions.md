@@ -30,16 +30,19 @@ cmake is default.
 * xcode
 
 # compiler
-gcc is default.
+
+gcc/gfortran is default.
 
 * aocc
+* fl: flang
 * gcc_arm64: cross-compiler
 * clang(1(5|6|7))
 * icc
 * icx
+* lf: lfortran
 * nvhpc
 
-# options
+# option
 
 * cd = CDash (continue on error and submit result)
 * cpp = C++
