@@ -51,6 +51,7 @@ gcc/gfortran is default.
 * h = high level
 * h5py
 * j = Java
+* jl = Julia
 * mpich = MPICH
 * ompi = Open MPI
 * p = parallel for HPC toolkits such as NVHPC / oneAPI
