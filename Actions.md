@@ -3,6 +3,7 @@
 arch-os-build-compiler-options
 
 # arch
+
 Follow OpenBSD convention.
 amd64 is default.
 
@@ -12,16 +13,21 @@ amd64 is default.
 * powerpc64(le)
 
 # os
+
 OpenBSD (obsd) is default.
 
+* cyg: Cygwin
+* fbsd: FreeBSD
 * lin
 * mac(1(3|4))
 * msys2
+* nbsd: NetBSD
 * obsd
 * win
 
 # build
-cmake is default.
+
+CMake is default.
 
 * auto
 * cmake
