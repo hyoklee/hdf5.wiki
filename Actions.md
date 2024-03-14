@@ -1,6 +1,6 @@
 # Naming Convention
 
-arch-os-build-compiler-options
+arch-os-build-compiler-option
 
 # arch
 
@@ -18,8 +18,8 @@ OpenBSD (obsd) is default.
 
 * cyg: Cygwin
 * fbsd: FreeBSD
-* lin
-* mac(1(3|4))
+* lin: Linux
+* mac(1(3|4)): macos
 * msys2
 * nbsd: NetBSD
 * obsd
@@ -41,7 +41,7 @@ gcc/gfortran is default.
 
 * aocc
 * fl: flang
-* gcc_arm64: cross-compiler
+* gcc_arm64|min: cross-compiler
 * clang(1(5|6|7))
 * icc
 * icx
@@ -50,19 +50,37 @@ gcc/gfortran is default.
 
 # option
 
-* cd = CDash (continue on error and submit result)
-* cpp = C++
+## configuration
+
 * d = debug (release is default)
-* f = Fortran
+* r = release (default)
+* sh = build shared
+
+## languages
+
 * h = high level
+* cpp = C++
+* f = Fortran
 * h5py
 * j = Java
 * jl = Julia
+
+## parallel
+
 * mpich = MPICH
 * ompi = Open MPI
 * p = parallel for HPC toolkits such as NVHPC / oneAPI
-* r = release (default)
-* s3 = read-only s3 vfd
-* sh = build shared
-* sf = sub-filing
+
+## thread-safety
+
 * ts = thread-safe
+
+## vfd
+
+* dr = direct vfd
+* mr = mirror vfd
+* s3 = read-only s3 vfd
+* sf = sub-filing
+
+## reporting
+* cd = CDash (continue on error and submit result)
