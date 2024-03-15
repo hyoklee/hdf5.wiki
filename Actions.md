@@ -19,7 +19,7 @@ OpenBSD (obsd) is default.
 * cyg: Cygwin
 * fbsd: FreeBSD
 * lin: Linux
-* mac(1(3|4)): macos
+* mac(1(3|4)): mac12 is default.
 * msys2
 * nbsd: NetBSD
 * obsd
