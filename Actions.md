@@ -40,7 +40,6 @@ CMake is default.
 gcc/gfortran is default.
 
 * aocc
-* f: gfortran
 * fl: flang
 * gcc_arm64|min: cross-compiler
 * clang(1(5|6|7))
