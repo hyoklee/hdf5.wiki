@@ -9,12 +9,19 @@
 	2532 - H5_ph5_filtered_writes (Failed)
 	2534 - H5_ph5_filtered_writes_no_sel (Failed)
 ```
-# Arm64 OpenBSD Hangs
+# Arm64 Hangs
 
+## OpenBSD
 ```
 The following tests FAILED:
 	  5 - H5TEST-testhdf5-select (Timeout)
 	 47 - H5TEST-set_extent (Timeout)
+	105 - H5SHELL-test_swmr (Timeout)
+```
+
+## FreeBSD
+```
+The following tests FAILED:
 	105 - H5SHELL-test_swmr (Timeout)
 ```
 
