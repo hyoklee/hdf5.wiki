@@ -46,6 +46,7 @@ gcc/gfortran is default.
 * icc
 * icx
 * lf: lfortran
+* ndk
 * nvhpc
 
 # option
