@@ -82,6 +82,7 @@ gcc/gfortran is default.
 * mr = mirror vfd
 * s3 = read-only s3 vfd
 * sf = sub-filing
+* tv = test vfd
 
 ## reporting
 * cd = CDash (continue on error and submit result)
