@@ -72,6 +72,10 @@ gcc/gfortran is default.
 * ompi = Open MPI
 * p = parallel for HPC toolkits such as NVHPC / oneAPI
 
+## file locking
+
+ * fl- = file locking off
+
 ## thread-safety
 
 * ts = thread-safe
