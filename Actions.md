@@ -74,7 +74,7 @@ gcc/gfortran is default.
 
 ## file locking
 
- * fl- = file locking off
+ * lck- = file locking off
 
 ## thread-safety
 
