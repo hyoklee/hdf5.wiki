@@ -51,6 +51,10 @@ gcc/gfortran is default.
 
 # option
 
+## compiler
+
+* o4 = -O4 for clang
+
 ## configuration
 
 * d = debug (release is default)
