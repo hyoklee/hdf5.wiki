@@ -29,6 +29,10 @@ The following tests FAILED:
 	105 - H5SHELL-test_swmr (Timeout)
 ```
 
+# CTEST_TEST_TIMEOUT
+
+Some tests (e.g., swmr) do not have TIMEOUT property.
+
 # NVHPC 24.3
 
 `dt_arith` and `dtransform` tests fail.
