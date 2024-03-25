@@ -1,3 +1,9 @@
+# Compression
+
+Never assume zlib output is the same. 
+zlib works differently on different CPU architectures. 
+Fedora now uses zlib-ng.
+
 # s390x riscv64 Autotools
 
   g++ is required.
