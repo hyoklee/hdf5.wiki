@@ -6,6 +6,7 @@ Fedora now uses zlib-ng.
 
 # s390x riscv64 Autotools
 
+ g++ is required. 
  libcpp is required. Install it via cmake package.
 
 # NFS Doesn't Work
