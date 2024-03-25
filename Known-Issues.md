@@ -1,3 +1,7 @@
+# s390x riscv64 Autotools
+
+  g++ is required.
+
 # NFS Doesn't Work
 
 `use_append_mchunks` test will fail.
