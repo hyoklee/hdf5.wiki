@@ -1,3 +1,7 @@
+# OpenMPI
+
+Version 4.1.5 or above is necessary to pass all tests.
+
 # Compression
 
 Never assume zlib output is the same. 
