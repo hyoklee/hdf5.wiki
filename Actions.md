@@ -92,5 +92,13 @@ gcc/gfortran is default.
 * sf = sub-filing
 * tv = test vfd
 
+## vol
+
+* mp = map api
+
+## dimension map
+
+* nr = new reference
+
 ## reporting
 * cd = CDash (continue on error and submit result)
