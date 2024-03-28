@@ -2,6 +2,14 @@
 
 Version 4.1.5 or above is necessary to pass all tests.
 
+| OS | Version |
+|----|---------|
+| Oracle Linux 9 | 4.1.1 |
+| OpenBSD | 4.1.4 |
+| Debian | 4.1.4 |
+| Ubuntu Preview | 4.1.6 |
+
+
 # Compression
 
 Never assume zlib output is the same. 
