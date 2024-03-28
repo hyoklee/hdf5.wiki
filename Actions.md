@@ -59,7 +59,8 @@ gcc/gfortran is default.
 
 * d = debug (release is default)
 * r = release (default)
-* sh = build shared
+* -sh = build shared off
+* st = build static
 
 ## languages
 
@@ -70,6 +71,11 @@ gcc/gfortran is default.
 * j = Java
 * jl = Julia
 
+## compression
+
+* sz: Szip
+* zl: zlib
+
 ## parallel
 
 * mpich = MPICH
@@ -78,7 +84,7 @@ gcc/gfortran is default.
 
 ## file locking
 
- * -lk = file locking off
+ * (-)lk = file locking (off)
 
 ## thread-safety
 
