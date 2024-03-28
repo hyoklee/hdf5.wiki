@@ -63,3 +63,12 @@ Some tests (e.g., swmr) do not have TIMEOUT property.
 # Flang and LFortran
 
 They are not supported yet.
+
+# Flang-new Latest
+
+Configuration fails:
+
+```
+CMake Error at config/cmake/HDF5UseFortran.cmake:171 (list):
+  list index: 2 out of range (-2, 1)
+```
