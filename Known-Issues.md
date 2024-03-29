@@ -1,3 +1,7 @@
+# vcpkg
+
+Ubuntu Preview / WSL doesn't work for hdf5:mingw64 package.
+
 # OpenMPI
 
 Version 4.1.5 or above is necessary to pass all tests.
