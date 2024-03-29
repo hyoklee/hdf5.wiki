@@ -106,5 +106,9 @@ gcc/gfortran is default.
 
 * nr = new reference
 
+## packaging
+
+* pmf = pack macos framework
+
 ## reporting
 * cd = CDash (continue on error and submit result)
