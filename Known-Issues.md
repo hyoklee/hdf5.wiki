@@ -13,6 +13,12 @@ Version 4.1.5 or above is necessary to pass all tests.
 | Debian | 4.1.4 |
 | Ubuntu Preview | 4.1.6 |
 
+# MPICH
+
+| OS | Version |
+|----| --------|
+| Oracle 9.1 | 4.1.1 |
+
 
 # Compression
 
