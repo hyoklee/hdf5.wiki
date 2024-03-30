@@ -37,6 +37,8 @@ Fedora now uses zlib-ng.
 
 # Windows Intel oneAPI HPC Toolkit
 
+Intel oneAPI MPI is mostly 3.x and supports some 4.0.
+
 ```
 	106 - MPI_TEST_testphdf5 (Failed)
 	125 - MPI_TEST_t_pflush1 (Timeout)
