@@ -1,3 +1,6 @@
+# Doxygen and clang-formatter
+
+  The `\image` doesn't allow long caption (>110) that will be split by clang-formatter.
 # vcpkg
 
 Ubuntu Preview / WSL doesn't work for hdf5:mingw64 package.
