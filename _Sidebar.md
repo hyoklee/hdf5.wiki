@@ -1,4 +1,4 @@
 Test
 
-[[Actions]]
-[[Known-Issues]]
+* [[Actions]]
+* [[Known-Issues]]
