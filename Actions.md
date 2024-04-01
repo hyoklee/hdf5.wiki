@@ -18,9 +18,7 @@ OpenBSD (obsd) is default.
 
 * cyg: Cygwin
 * fbsd: FreeBSD
-* lin: Linux
-  * deb: Debian
-  * ubu: Ubuntu Preview
+* lin: Linux (Ubuntu latest)
 * mac(1(3|4)): mac12 is default.
 * msys2
 * nbsd: NetBSD
