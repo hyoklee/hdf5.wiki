@@ -1,3 +1,7 @@
+# Images
+
+Check [images](https://github.com/actions/runner-images?tab=readme-ov-file#available-images) first.
+
 # Naming Convention
 
 arch-os-build-compiler-option
