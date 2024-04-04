@@ -1,3 +1,8 @@
+# CDash Continuous
+
+If there are many timeout errors, the next cron job will be affected.
+CDash Continuous group look abnormal.
+
 # Doxygen and clang-formatter
 
   The `\image` doesn't allow long caption (>110) that will be split by clang-formatter.
