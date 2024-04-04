@@ -41,7 +41,7 @@ CMake is default.
 
 # compiler
 
-gcc/gfortran is default.
+gcc/gfortran or clang(13) or MSVC is default.
 
 * aocc
 * fl: flang
