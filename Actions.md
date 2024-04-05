@@ -28,6 +28,12 @@ OpenBSD (obsd) is default.
 * nbsd: NetBSD
 * obsd
 * win(10|11): [windows server 2022](https://github.com/actions/runner-images?tab=readme-ov-file#available-images) is default.
+* wsl:
+  * ubu: Ubuntu / WSL
+  * deb: Debian / WSL
+  * kali: Kali / WSL
+  * suse: OpenSuse TumbleWeed / WSL
+  * ora: Oracle 9 / WSL
 
 # build
 
