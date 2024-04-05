@@ -27,7 +27,7 @@ OpenBSD (obsd) is default.
 * msys2
 * nbsd: NetBSD
 * obsd
-* win(10|11|2019): [windows server 2022](https://github.com/actions/runner-images?tab=readme-ov-file#available-images) is default.
+* win(10|11|19): windows server 2022 is default. win19 is windows server 2019.
 * wsl:
   * ubu: Ubuntu / WSL
   * deb: Debian / WSL
