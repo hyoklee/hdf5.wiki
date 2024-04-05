@@ -1,4 +1,4 @@
-# H5DUMP-tfloats
+# H5DUMP-tfloatsattrs
 
 Win19 MSVC Debug mode test fails.
 
