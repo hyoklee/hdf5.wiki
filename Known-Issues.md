@@ -2,6 +2,8 @@
 
 ## tar
 
+Use gtar.
+
 ```tar: pax_global_header: typeflag 'g' not recognized, converting to regular file```
 
 ## autoconf
