@@ -1,3 +1,7 @@
+# WSL v1
+
+Both Debian and Kali fail `dt_arith` test.
+
 # Solaris 11.4
 
 ## tar
