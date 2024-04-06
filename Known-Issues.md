@@ -20,7 +20,9 @@ Latest package can't be installed.
 
 ## cmake
 
-package installation fails.
+CMake version is too old.
+
+```CMake 3.18 or higher is required.  You are running version 3.9.1```
 
 
 # Windows H5DUMP-tfloatsattrs
