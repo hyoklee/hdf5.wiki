@@ -1,3 +1,7 @@
+# Solaris tar
+
+```tar: pax_global_header: typeflag 'g' not recognized, converting to regular file```
+
 # H5DUMP-tfloatsattrs
 
 Win19 MSVC Debug mode test fails.
