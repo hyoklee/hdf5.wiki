@@ -1,10 +1,31 @@
-# Solaris tar
+# Solaris 11.4
+
+## tar
 
 ```tar: pax_global_header: typeflag 'g' not recognized, converting to regular file```
 
-# H5DUMP-tfloatsattrs
+## autoconf
 
-Win19 MSVC Debug mode test fails.
+Default is 2.69. HDF5 requires 2.71.
+
+Latest package can't be installed.
+
+```
+ pkg install: No matching version of developer/build/automake can be installed:
+1176
+    Reject:  pkg://solaris/developer/build/automake@1.16.3-11.4.42.0.0.111.0
+1177
+    Reason:  This version is excluded by installed incorporation consolidation/userland/userland-incorporation@11.4-11.4.0.0.1.14.0
+```
+
+## cmake
+
+package installation fails.
+
+
+# Windows H5DUMP-tfloatsattrs
+
+Win19 MSVC Debug mode test fails. Release mode is fine.
 
 # CDash Continuous
 
