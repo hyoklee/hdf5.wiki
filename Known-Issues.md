@@ -1,3 +1,18 @@
+# Oracle Linux 9.1 RPM Installation
+
+Install gfortran first.
+
+```dnf install gfortran```
+
+Otherwise, you get an error message
+
+```
+# rpm -i HDF5-1.14.4.2-1.x86_64.rpm
+error: Failed dependencies:
+        libgfortran.so.5()(64bit) is needed by HDF5-1.14.4.2-1.x86_64
+        libgfortran.so.5(GFORTRAN_8)(64bit) is needed by HDF5-1.14.4.2-1.x86_64
+```
+
 # WSL v1
 
 Both Debian and Kali fail `dt_arith` test.
