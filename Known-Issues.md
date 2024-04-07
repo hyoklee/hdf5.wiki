@@ -40,6 +40,8 @@ Latest package can't be installed.
     Reason:  This version is excluded by installed incorporation consolidation/userland/userland-incorporation@11.4-11.4.0.0.1.14.0
 ```
 
+Use snapshot, which doesn't require `autogen.sh`.
+
 ## cmake
 
 CMake version is too old.
