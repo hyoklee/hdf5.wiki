@@ -33,7 +33,10 @@ CMake version is too old.
 
 # Windows H5DUMP-tfloatsattrs
 
-Win19 MSVC Debug mode test fails. Release mode is fine.
+Win19 MSVC Debug mode test fails. 
+Release mode is fine.
+
+Win22 MSVC is fine for Debug mode.
 
 # CDash Continuous
 
