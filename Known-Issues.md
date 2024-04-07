@@ -1,3 +1,8 @@
+# macOS x86_64 Release
+
+`H5IMPORT-ASCII_I16-H5DMP_CMP` test fails.
+
+
 # Oracle Linux 9.1 RPM Installation
 
 Install gfortran first.
