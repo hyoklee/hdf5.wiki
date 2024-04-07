@@ -16,6 +16,7 @@ error: Failed dependencies:
 # WSL v1
 
 Both Debian and Kali fail `dt_arith` test.
+OpenSuse 15.2 hangs during configuration for both CMake & Autotools.
 
 # Solaris 11.4
 
