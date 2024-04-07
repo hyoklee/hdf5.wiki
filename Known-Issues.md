@@ -55,8 +55,8 @@ Win22 MSVC is fine for Debug mode.
 
 # CDash Continuous
 
-If there are many timeout errors, the next cron job will be affected.
-CDash Continuous group look abnormal.
+If there are many timeout errors, they affect the next cron job.
+CDash Continuous group will look abnormal.
 
 # Doxygen and clang-formatter
 
