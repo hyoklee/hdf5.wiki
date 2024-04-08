@@ -61,7 +61,7 @@ Release mode is fine.
 
 Win22 MSVC is fine for Debug mode.
 
-Win22 ifx Release mode fails.
+Win22 Intel oneAPI Release mode fails.
 
 # CDash Continuous
 
