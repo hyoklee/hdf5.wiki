@@ -116,6 +116,11 @@ gcc/gfortran or clang(13) or MSVC is default.
 
 * nr = new reference
 
+## misc.
+
+* da = debug apis
+* dw = developer warnings
+
 ## packaging
 
 * pmf = pack macos framework
