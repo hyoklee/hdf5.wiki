@@ -61,6 +61,8 @@ Release mode is fine.
 
 Win22 MSVC is fine for Debug mode.
 
+Win22 ifx Release mode fails.
+
 # CDash Continuous
 
 If there are many timeout errors, they affect the next cron job.
