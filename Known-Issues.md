@@ -57,14 +57,16 @@ CMake version is too old.
 ```CMake 3.18 or higher is required.  You are running version 3.9.1```
 
 
-# Windows H5DUMP-tfloatsattrs
+# Windows H5DUMP-tfloatsattrs Test
 
-Win19 MSVC Debug mode test fails. 
-Release mode is fine.
+| OS    | Compiler | Mode    | Result |
+|-------|----------|---------|--------|
+| Win19 | MSVC     | Release | PASS   |
+| Win19 | MSVC     | Debug   | FAIL   |
+| Win22 | icx      | Release | FAIL   |
+| Win22 | icx      | Debug   | FAIL   |
 
-Win22 MSVC is fine for Debug mode.
-
-Win22 Intel oneAPI Release mode fails.
+Win22 MSVC is fine for both Release and Debug modes.
 
 # CDash Continuous
 
@@ -74,9 +76,44 @@ CDash Continuous group will look abnormal.
 # Doxygen and clang-formatter
 
   The `\image` doesn't allow long caption (>110) that will be split by clang-formatter.
+  
+# MSYS2
+
+Build is fine with both CMake and Autotools. Tests fail.
+
+# cpp_testhdf5
+
+Test fails on VS 2019 clang-cl 12.0 during clean-up. MSVC is fine.
+
+# Android
+
+NDK and OpenHarmony SDK can build HDF5 with CMake. Tests will fail.
+
+# GCC MinGW64 Cross Compilation
+
+Build is fine with CMake. Some tests will fail.
+
+# Cygwin Autotools
+
+Tests fail. Use CMake to make tests pass.
+
+# Subfiling VFD
+
+C11 stdatomic.h must be available. Use latest MPICH / OpenMPI to make tests pass.
+
+```
+Subfiling VFD requires atomic operations support.  C11 stdatomic.h NOT
+  available.
+```
+
+# No Support for 128 bit Integer
+
+HDF5 doesn't support 128 (or above) bit integer natively.
+  
 # vcpkg
 
 Ubuntu Preview / WSL doesn't work for hdf5:mingw64 package.
+Ubuntu 22.04 / WSL works fine.
 
 # OpenMPI
 
@@ -84,16 +121,18 @@ Version 4.1.5 or above is necessary to pass all tests.
 
 | OS | Version |
 |----|---------|
-| Oracle Linux 9 | 4.1.1 |
-| OpenBSD | 4.1.4 |
+| Oracle Linux 9.1 | 4.1.1 |
+| OpenBSD 7.4 | 4.1.4 |
 | Debian | 4.1.4 |
 | Ubuntu Preview | 4.1.6 |
 
 # MPICH
 
+4.2 or above is necessary for all tests to pass.
+
 | OS | Version |
 |----| --------|
-| Oracle 9.1 | 4.1.1 |
+| Oracle Linux 9.1 | 4.1.1 |
 
 
 # Compression
@@ -102,10 +141,12 @@ Never assume zlib output is the same.
 zlib works differently on different CPU architectures. 
 Fedora now uses zlib-ng.
 
-# s390x riscv64 Autotools
+# s390x & riscv64 Autotools
 
  g++ is required. 
- libcpp is required. Install it via cmake package.
+ libcpp is required. 
+ 
+ `cmake` package installs them.
 
 # NFS Doesn't Work
 
@@ -166,4 +207,20 @@ Configuration fails:
 ```
 CMake Error at config/cmake/HDF5UseFortran.cmake:171 (list):
   list index: 2 out of range (-2, 1)
+```
+
+Actual failure:
+```
+        /usr/bin/flang-new -O3 CMakeFiles/cmTC_b4676.dir/testFortranCompiler1.f90.o -o cmTC_b4676  -lm -ldl
+        /usr/bin/ld: CMakeFiles/cmTC_b4676.dir/testFortranCompiler1.f90.o: in function `_QQmain':
+        FIRModule:(.text+0x56): undefined reference to `_QMiso_fortran_envECinteger_kinds'
+        /usr/bin/ld: FIRModule:(.text+0x185): undefined reference to `_QMiso_fortran_envECinteger_kinds'
+        /usr/bin/ld: FIRModule:(.text+0x3fa): undefined reference to `_QMiso_fortran_envECreal_kinds'
+        /usr/bin/ld: FIRModule:(.text+0x534): undefined reference to `_QMiso_fortran_envECreal_kinds'
+        /usr/bin/ld: FIRModule:(.text+0x5ca): undefined reference to `_QMiso_fortran_envECreal_kinds'
+        /usr/bin/ld: FIRModule:(.text+0x660): undefined reference to `_QMiso_fortran_envECreal_kinds'
+        /usr/bin/ld: FIRModule:(.text+0x6f9): undefined reference to `_QMiso_fortran_envECreal_kinds'
+        /usr/bin/ld: FIRModule:(.text+0x83d): undefined reference to `_QMiso_fortran_envEClogical_kinds'
+        /usr/bin/ld: FIRModule:(.text+0x96f): undefined reference to `_QMiso_fortran_envEClogical_kinds'
+        flang-new: error: linker command failed with exit code 1 (use -v to see invocation)
 ```
