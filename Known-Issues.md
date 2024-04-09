@@ -1,6 +1,9 @@
-# macOS x86_64 Release
+# GitHub-generated Source Code Packages
 
-`H5IMPORT-ASCII_I16-H5DMP_CMP` test fails.
+They include hidden files.
+Please use our tarballs, not the auto-generated ones.
+
+https://github.com/orgs/community/discussions/6003
 
 
 # Oracle Linux 9.1 RPM Installation
