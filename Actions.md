@@ -50,6 +50,7 @@ CMake is default.
 gcc/gfortran or clang(13) or MSVC is default.
 
 * aocc
+* dvc: DevEco Clang
 * fl: flang
 * gcc_arm64|min: cross-compiler
 * clang(1(5|6|7))
