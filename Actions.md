@@ -4,7 +4,7 @@ Check [images](https://github.com/actions/runner-images?tab=readme-ov-file#avail
 
 # Naming Convention
 
-arch-os-build-compiler-option
+arch-os-build-compiler-parallel-api-option
 
 # arch
 
@@ -74,7 +74,6 @@ gcc/gfortran or clang(13) or MSVC is default.
 
 ## languages
 
-* h = high level
 * cpp = C++
 * f = Fortran
 * h5py
@@ -92,6 +91,12 @@ gcc/gfortran or clang(13) or MSVC is default.
 * ompi = Open MPI
 * p = parallel for HPC toolkits such as NVHPC / oneAPI
 
+## API
+
+* h = high level
+* mp = map api (VOL)
+* da = debug apis
+
 ## file locking
 
  * (-)lk = file locking (off)
@@ -108,17 +113,12 @@ gcc/gfortran or clang(13) or MSVC is default.
 * sf = sub-filing
 * tv = test vfd
 
-## vol
-
-* mp = map api
-
 ## dimension map
 
 * nr = new reference
 
 ## misc.
 
-* da = debug apis
 * dw = developer warnings
 
 ## packaging
