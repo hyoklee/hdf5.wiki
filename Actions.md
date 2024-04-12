@@ -77,7 +77,7 @@ gcc/gfortran or clang(13) or MSVC is default.
 
 * cpp = C++
 * f = Fortran
-* h5py
+* py = Python (h5py)
 * j = Java
 * jl = Julia
 
