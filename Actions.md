@@ -28,7 +28,7 @@ OpenBSD (obsd) is default.
 * nbsd: NetBSD
 * obsd
 * win(10|11|19): windows server 2022 is default. win19 is windows server 2019.
-* wsl:
+* WSL(1): Default is WSL2
   * ubu: Ubuntu / WSL
   * deb: Debian / WSL
   * kali: Kali / WSL
