@@ -61,16 +61,17 @@ gcc/gfortran or clang(13) or MSVC is default.
 
 # option
 
-## compiler
-
-* o4 = -O4 for clang
-
 ## configuration
 
 * d = debug (release is default)
 * r = release (default)
 * -sh = build shared off
 * st = build static
+
+## compiler
+
+* dw = developer warnings
+* o4 = -O4 for clang
 
 ## languages
 
@@ -114,9 +115,6 @@ gcc/gfortran or clang(13) or MSVC is default.
 * sf = sub-filing
 * tv = test vfd
 
-## misc.
-
-* dw = developer warnings
 
 ## packaging
 
