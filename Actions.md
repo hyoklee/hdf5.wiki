@@ -95,6 +95,7 @@ gcc/gfortran or clang(13) or MSVC is default.
 
 * h = high level
 * mp = map api (VOL)
+* nr = new reference (dimension map)
 * da = debug apis
 
 ## file locking
@@ -112,10 +113,6 @@ gcc/gfortran or clang(13) or MSVC is default.
 * s3 = read-only s3 vfd
 * sf = sub-filing
 * tv = test vfd
-
-## dimension map
-
-* nr = new reference
 
 ## misc.
 
