@@ -67,8 +67,8 @@ CMake version is too old.
 |-------|----------|---------|--------|
 | Win19 | MSVC     | Release | PASS   |
 | Win19 | MSVC     | Debug   | FAIL   |
-| Win22/Win11 | icx      | Release | FAIL   |
-| Win22 | icx      | Debug   | FAIL   |
+| Win(11) | icx      | Release | FAIL   |
+| Win | icx      | Debug   | FAIL   |
 
 Win22 MSVC is fine for both Release and Debug modes.
 
