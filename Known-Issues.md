@@ -163,7 +163,6 @@ Fedora now uses zlib-ng.
 # Windows Intel oneAPI HPC Toolkit
 
 Intel oneAPI MPI is mostly 3.x and supports some 4.0.
-
 ```
 	106 - MPI_TEST_testphdf5 (Failed)
 	125 - MPI_TEST_t_pflush1 (Timeout)
@@ -173,6 +172,8 @@ Intel oneAPI MPI is mostly 3.x and supports some 4.0.
 	2532 - H5_ph5_filtered_writes (Failed)
 	2534 - H5_ph5_filtered_writes_no_sel (Failed)
 ```
+t_pflush test failure occurs on Win10 w/ 4 core system, not Win11.
+
 # Arm64 Hangs
 
 ## OpenBSD
