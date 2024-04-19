@@ -6,6 +6,12 @@
 
 Adjust using `CTEST_DROP_LOCATION_INIT`.
 
+# Group
+
+* Continuous: Local Machines
+* Nightly: GH Actions + HDF5 repo
+* Experimental: Anything for forked repos
+
 # Site
 
 * cyg: Cygwin
