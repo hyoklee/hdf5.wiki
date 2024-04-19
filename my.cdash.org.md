@@ -8,9 +8,9 @@ Adjust using `CTEST_DROP_LOCATION_INIT`.
 
 # Group
 
-* Continuous: Local Machines
+* Continuous: Local Machines + HDF5 repo
 * Nightly: GH Actions + HDF5 repo
-* Experimental: Anything for forked repos
+* Experimental: Any for forked repos
 
 # Site
 
