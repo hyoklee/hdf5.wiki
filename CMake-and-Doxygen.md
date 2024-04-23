@@ -3,5 +3,5 @@
 2. `make doxygen`
 
 # Check
-
-https://hyoklee.github.io/hdf5/develop/
+1. `cd hdf5lib_docs/`
+2. https://hyoklee.github.io/hdf5/develop/
