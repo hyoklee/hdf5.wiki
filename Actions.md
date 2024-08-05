@@ -93,6 +93,7 @@ gcc/gfortran or clang(13) or MSVC is default.
 * mpich = MPICH
 * ompi = Open MPI
 * p = parallel for HPC toolkits such as NVHPC / oneAPI
+* pt = parallel tools
 
 ## API
 
