@@ -194,9 +194,10 @@ The following tests FAILED:
 
 Some tests (e.g., swmr) do not have TIMEOUT property.
 
-# NVHPC 24.3
+# NVHPC 24.3 & 24.7
 
 `dt_arith` (debug & release) and `dtransform` (release) tests fail.
+`-acc=verystrict` doesn't help.
 
 # Flang and LFortran
 
