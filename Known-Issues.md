@@ -172,7 +172,13 @@ Intel oneAPI MPI is mostly 3.x and supports some 4.0.
 	2532 - H5_ph5_filtered_writes (Failed)
 	2534 - H5_ph5_filtered_writes_no_sel (Failed)
 ```
-t_pflush test failure occurs on Win10 w/ 4 core system, not Win11.
+
+`t_pflush1` test failure occurs on Win10 w/ 4 core system, not Win11.
+
+```
+	129 - MPI_TEST_t_select_io_dset (Failed)
+	131 - MPI_TEST_t_filters_parallel (Failed)
+```
 
 # Arm64 Hangs
 
