@@ -1,3 +1,16 @@
+# gcc-4.8.5
+
+This will cause the following error:
+```
+ CMake Error at config/cmake/ConfigureChecks.cmake:729 (message):
+  Compilation of C maximum decimal precision for C - Failed
+Call Stack (most recent call first):
+  config/cmake/ConfigureChecks.cmake:754 (C_RUN)
+  CMakeLists.txt:496 (include)
+```
+
+Use `CFLAGS='-std=c99'`.
+
 # x86
 
 https://github.com/llvm/llvm-project/blob/release/15.x/llvm/docs/ReleaseNotes.rst#changes-to-the-x86-backend
