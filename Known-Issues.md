@@ -1,6 +1,6 @@
 # realloc()
 
-Ubuntu + clang + Address Sanitizer has size limit of `0x10000000000`. (#243)
+Ubuntu + clang + Address Sanitizer has a size limit of `0x10000000000`.
 
 # gcc-4.8.5
 
