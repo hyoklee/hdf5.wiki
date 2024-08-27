@@ -1,3 +1,7 @@
+# realloc()
+
+Ubuntu + clang + Address Sanitizer has size limit of `0x10000000000`.
+
 # gcc-4.8.5
 
 This will cause the following error:
