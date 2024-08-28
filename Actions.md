@@ -74,6 +74,9 @@ gcc/gfortran or clang(13) or MSVC is default.
 
 * dw = developer warnings
 * o4 = -O4 for clang
+* s_l = sanitizer leak
+* s_a = sanitizer address
+* s_m - sanitizer memory
 
 ## languages
 
