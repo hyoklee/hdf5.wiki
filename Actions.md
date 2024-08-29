@@ -91,6 +91,11 @@ gcc/gfortran or clang(13) or MSVC is default.
 * sz: Szip
 * zl: zlib
 
+## data conversion
+
+* wa: accuray
+* we: exception
+
 ## parallel
 
 * mpich = MPICH
@@ -127,4 +132,5 @@ gcc/gfortran or clang(13) or MSVC is default.
 * pmf = pack macos framework
 
 ## reporting
+
 * cd = CDash (continue on error and submit result)
