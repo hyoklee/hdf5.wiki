@@ -1,3 +1,7 @@
+# FreeBSD OpenMPI
+
+CMake can't find the MPI package.
+
 # realloc()
 
 Ubuntu + clang + Address Sanitizer has a size limit of `0x10000000000`.
