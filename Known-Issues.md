@@ -150,9 +150,10 @@ Version 4.1.5 or above is necessary to pass all tests.
 
 | OS | Version |
 |----|---------|
+| Debian | 4.1.4 |
+| FreeBSD 14.1 | 5.0.3_2 |
 | Oracle Linux 9.1 | 4.1.1 |
 | OpenBSD 7.4 | 4.1.4 |
-| Debian | 4.1.4 |
 | Ubuntu Preview | 4.1.6 |
 
 # MPICH
