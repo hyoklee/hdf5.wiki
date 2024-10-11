@@ -88,7 +88,7 @@ gcc/gfortran or clang(13) or MSVC is default.
 
 ## compression
 
-* aec: libaec
+* ae: libaec
 * sz: szip
 * zl: zlib
 
