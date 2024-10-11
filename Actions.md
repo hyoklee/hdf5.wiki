@@ -88,12 +88,13 @@ gcc/gfortran or clang(13) or MSVC is default.
 
 ## compression
 
-* sz: Szip
+* aec: libaec
+* sz: szip
 * zl: zlib
 
 ## data conversion
 
-* wa: accuray
+* wa: accuracy
 * we: exception
 
 ## parallel
