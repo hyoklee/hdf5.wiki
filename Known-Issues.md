@@ -1,3 +1,23 @@
+# OpenBSD i386
+
+There are many test failures on Oracle VM VirtualBox:
+
+```
+The following tests FAILED:
+          3 - H5TEST-testhdf5-base (Timeout)
+          5 - H5TEST-testhdf5-select (Timeout)
+         11 - H5TESTXPR-earray (Timeout)
+         14 - H5TESTXPR-objcopy (Timeout)
+         23 - H5TEST-istore (Timeout)
+         28 - H5TEST-dsets (Timeout)
+         31 - H5TEST-cmpd_dset (Timeout)
+         32 - H5TEST-mdset (Timeout)
+         47 - H5TEST-set_extent (Timeout)
+         48 - H5TEST-ttsafe (Timeout)
+         62 - H5TEST-vds (Timeout)
+        187 - H5DIFF-h5diff_100 (Timeout)
+```
+
 # FreeBSD OpenMPI
 
 CMake can't find the MPI package.
