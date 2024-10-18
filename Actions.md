@@ -127,6 +127,8 @@ gcc/gfortran or clang(13) or MSVC is default.
 * sf = sub-filing
 * tv = test vfd
 
+## testing
+* bt = build testing
 
 ## packaging
 
