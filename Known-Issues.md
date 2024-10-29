@@ -1,3 +1,12 @@
+# Windows Thread-Safety
+
+`vds` test hangs.
+
+```
+  60/2300 Test   #61: H5TEST-mf ..................................................................   Passed    5.33 sec
+          Start   62: H5TEST-vds
+```
+
 # OpenBSD i386
 
 There are many test failures on Oracle VM VirtualBox:
