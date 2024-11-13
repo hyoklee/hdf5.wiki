@@ -1,3 +1,21 @@
+# Alpine i386
+
+`h5ex_table_11` test fails.
+
+```
+-- Require TEST_EXPECT to be defined
+-- COMMAND:  /home/runner/work/hdf5/hdf5/build/bin/h5dump ;h5ex_table_11.h5
+-- COMMAND Result: 0
+-- COMMAND Error: 
+-- line = 180
+***ACTUAL:          (0): -99
+****REFER:          (0): 0
+
+-- COMPARE Result: 1
+CMake Error at /home/runner/work/hdf5/hdf5/config/cmake/runTest.cmake:302 (message):
+  Failed: The output of h5ex_table_11.ddl.out did not match h5ex_table_11.ddl
+```
+
 # Windows Thread-Safety
 
 `vds` test hangs.
