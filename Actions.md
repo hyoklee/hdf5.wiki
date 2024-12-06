@@ -4,7 +4,7 @@ Check [images](https://github.com/actions/runner-images?tab=readme-ov-file#avail
 
 # Naming Convention
 
-arch-os-build-compiler-parallel-api-option
+arch-os-build-compiler-option
 
 # arch
 
