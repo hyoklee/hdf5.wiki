@@ -128,6 +128,8 @@ gcc/gfortran or clang(13) or MSVC is default.
 * tv = test vfd
 
 ## testing
+
+* api = api testing
 * bt = build testing
 
 ## packaging
