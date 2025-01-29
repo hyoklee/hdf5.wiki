@@ -1,5 +1,14 @@
 ![repology](https://repology.org/badge/vertical-allrepos/openmpi.svg?header=openmpi)
 
+# macOS
+
+CMake:
+
+```
+-- Found MPI_C: /opt/homebrew/Cellar/mpich/4.2.3/lib/libmpi.dylib (found version "4.1")
+-- Found MPI: TRUE (found version "4.1")
+```
+
 # ubuntu
 
 apt:
