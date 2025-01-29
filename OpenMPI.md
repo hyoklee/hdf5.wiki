@@ -1,5 +1,21 @@
 ![repology](https://repology.org/badge/vertical-allrepos/openmpi.svg?header=openmpi)
 
+# ubuntu
+
+apt:
+
+```
+Get:23 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 openmpi-common all 4.1.6-7ubuntu2 [170 kB]
+Get:24 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 openmpi-bin amd64 4.1.6-7ubuntu2 [114 kB]
+```
+
+CMake:
+
+```
+-- Found MPI_C: /usr/bin/mpicc (found version "3.1")
+-- Found MPI: TRUE (found version "3.1")
+```
+
 # fedora:latest MPI Version
 
 dnf:
