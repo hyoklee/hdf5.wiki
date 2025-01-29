@@ -1,0 +1,1 @@
+![repology](https://repology.org/badge/vertical-allrepos/hdf5.svg?header=openmpi)
