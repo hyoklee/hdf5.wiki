@@ -1,4 +1,4 @@
-![repology](https://repology.org/badge/vertical-allrepos/hdf5.svg?header=openmpi)
+![repology](https://repology.org/badge/vertical-allrepos/openmpi.svg?header=openmpi)
 
 # fedora:latest MPI Version
 
