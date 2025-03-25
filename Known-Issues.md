@@ -1,3 +1,7 @@
+# RedHat8
+
+libaec package doesn't install libaec-config.cmake.
+
 # Alpine i386
 
 `h5ex_table_11` test fails.
