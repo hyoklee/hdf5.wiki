@@ -269,6 +269,10 @@ The following tests FAILED:
 	105 - H5SHELL-test_swmr (Timeout)
 ```
 
+## MacOS 15
+
+`t_big_io` hangs.
+
 # CTEST_TEST_TIMEOUT
 
 Some tests (e.g., swmr) do not have TIMEOUT property.
