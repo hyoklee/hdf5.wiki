@@ -46,6 +46,12 @@ CMake is default.
 * spack
 * xcode
 
+# mpi
+
+* ompi
+* mpich
+* cray
+
 # compiler
 
 gcc/gfortran or clang(13) or MSVC is default.
@@ -99,9 +105,6 @@ gcc/gfortran or clang(13) or MSVC is default.
 
 ## parallel
 
-* mpich = MPICH
-* ompi = Open MPI
-* p = parallel for HPC toolkits such as NVHPC / oneAPI
 * pt = parallel tools
 
 ## API
@@ -126,6 +129,14 @@ gcc/gfortran or clang(13) or MSVC is default.
 * s3 = read-only s3 vfd
 * sf = sub-filing
 * tv = test vfd
+
+## vol
+* v2: adios2
+* va: async
+* vc: cache
+* ve: external passthrough
+* vl: log
+* vr: rest
 
 ## testing
 
