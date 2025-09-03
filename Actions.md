@@ -8,7 +8,7 @@ arch-os-build-compiler-option
 
 # arch
 
-Follow OpenBSD convention.
+Follow OpenBSD [convention](https://www.openbsd.org/plat.html).
 amd64 is default.
 
 * amd64
