@@ -48,9 +48,10 @@ CMake is default.
 
 # mpi
 
-* ompi
-* mpich
-* cray
+* cmpi: Cray MPI
+* impi: Intel oneAPI MPI
+* ompi: OpenMPI
+* mpich: MPICH
 
 # compiler
 
