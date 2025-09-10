@@ -20,21 +20,23 @@ amd64 is default.
 
 OpenBSD (obsd) is default.
 
+* cent: CentOS
 * cyg: Cygwin
+* deb: Debian
 * fbsd: FreeBSD
 * lin: Linux (Ubuntu latest)
-* mac(1(3|4)): mac12 is default.
+* kali: Kali (/ WSL)
+* mac: mac-14 is default. (-1(3|4|5))
 * msys2
 * nbsd: NetBSD
 * obsd
 * ohos: OpenHarmony OS
+* ora: Oracle (9 / WSL)
+* sol: Solaris
+* suse: OpenSuse TumbleWeed / WSL
 * win(10|11|19): windows server 2022 is default. win19 is windows server 2019.
-* WSL(1): Default is WSL2
-  * ubu: Ubuntu / WSL
-  * deb: Debian / WSL
-  * kali: Kali / WSL
-  * suse: OpenSuse TumbleWeed / WSL
-  * ora: Oracle 9 / WSL
+* WSL(-1|2): Default is WSL-2. win19 uses WSL-1.
+* ubu: Ubuntu (/ WSL)
 
 # build
 
@@ -55,17 +57,19 @@ CMake is default.
 
 # compiler
 
-gcc/gfortran or clang(13) or MSVC is default.
+gcc/gfortran or clang (mac) or MSVC (win) is default.
 
 * aocc
 * dvc: DevEco Clang
 * fl: flang
 * gcc_arm64|min: cross-compiler
-* clang(1(5|6|7))
+* cl: clang (-(1(5|6|7)|2(0|1))
 * icc
 * icx
+* ifx
+* jdk: Java (2(1|2|3|4))
 * lf: lfortran
-* ndk
+* ndk: Android
 * nvhpc
 
 # option
