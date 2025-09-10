@@ -55,6 +55,7 @@ CMake is default.
 * impi: Intel oneAPI MPI
 * ompi: OpenMPI
 * mpich: MPICH
+* nvhpc: NVHPC (OpenMPI)
 
 # compiler
 
@@ -68,10 +69,12 @@ gcc/gfortran or clang (mac) or MSVC (win) is default.
 * icc
 * icx
 * ifx
-* jdk: Java (2(1|2|3|4))
+* jdk: Java Development Kit (2(1|2|3|4))
 * lf: lfortran
-* ndk: Android
-* nvhpc
+* ndk: Android Development Kit
+* nvc(c): NVHPC C
+ *nvc++: NVHPC C++
+* nvfortran: NVHPC Fortran
 
 # option
 
