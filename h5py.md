@@ -2,11 +2,13 @@
 
 HDF5 = develop
 
-| Python | h5py    | Errors |
-|--------|---------|--------|
-| 3.13.5 | master  |  1     |
-| 3.13.5 | ajelenak|  0     |
-| 3.12.3 | ajelenak|  2     |
+|Site  | Python | h5py    | Errors |
+|------|--------|---------|--------|
+|GH    | 3.13.5 | master  |  1     |
+|WSL   | 3.13.5 | ajelenak|  0     |
+|GH    | 3.13.5 | ajelenak|  2     |
+|GH    | 3.12.3 | ajelenak|  2     |
+
 
 ```
 =========================== short test summary info ============================
