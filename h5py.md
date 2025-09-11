@@ -22,9 +22,9 @@ Time in seconds.
 
 | Task | develop | 1.14.6 |
 |------|---------|--------|
-| c    | 6.851   |        |
-| r    | 4.480   |        |
-| r+th | 4.315   |        |
+| c    | 6.851   | 7.166  |
+| r    | 4.480   | 4.499  |
+| r+th | 4.315   | 4.328  |
 
 ```
 INFO:__main__:Saving data in /tmp/tmpgqs8zos3/benchmark_slicing.h5
