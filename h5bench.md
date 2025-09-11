@@ -1,4 +1,4 @@
-# h5bench
+# WSL/ubu-24
 
 It needs pytest.
 Use `spack load py-pytest`.
