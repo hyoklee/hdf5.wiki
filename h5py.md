@@ -8,7 +8,7 @@ WSL = ubu-24 on Windows Subsystem for Linux
 
 |Site  | Python | h5py    | Errors |
 |------|--------|---------|--------|
-|GH    | 3.13.5 | master  |  1     |
+|GH    | 3.13.5 | master  |  [1](https://github.com/HDFGroup/hdf5/issues/5790) |
 |WSL   | 3.13.5 | ajelenak|  0     |
 |GH    | 3.13.5 | ajelenak|  2     |
 |GH    | 3.12.3 | ajelenak|  2     |
