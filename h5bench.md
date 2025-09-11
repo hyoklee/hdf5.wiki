@@ -1,7 +1,7 @@
 # h5bench
 
 It needs pytest.
-Use `spack load py-pytes`.
+Use `spack load py-pytest`.
 
 | HDF5  | Time |
 |-------|------|
