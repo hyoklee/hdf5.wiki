@@ -1,10 +1,9 @@
 # Test
 
-h5 = develop
-GH = GitHub
-WSL = ubu-24 on Windows Subsystem for Linux
-
-[ajelenak](https://github.com/ajelenak/h5py/tree/fix-test-h5pl-remove)
+* h5 = develop
+* GH = GitHub
+* WSL = ubu-24 on Windows Subsystem for Linux
+* ajelenak = AJ's h5py [fork](https://github.com/ajelenak/h5py/tree/fix-test-h5pl-remove)
 
 |Site  | Python | h5py    | Errors |
 |------|--------|---------|--------|
