@@ -1,6 +1,6 @@
 # Dashboard
 
-* (Duration)[https://hyoklee.github.io/h5bench/]
+* [Duration](https://hyoklee.github.io/h5bench/)
 
 # WSL/ubu-24
 
