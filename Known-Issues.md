@@ -1,3 +1,17 @@
+# Building HDF5 Fortran Examples
+
+```
+Fatal Error: Cannot open module file ‘mpi.mod’ for reading at (1): No such file or directory
+```
+
+Always use `mpifort` or `mpiifx`:
+
+```
+    -DCMAKE_CXX_COMPILER=mpicxx \
+    -DCMAKE_C_COMPILER=mpicc \
+    -DCMAKE_Fortran_COMPILER=mpifort \
+```
+
 # RedHat8
 
 libaec package doesn't install libaec-config.cmake.
