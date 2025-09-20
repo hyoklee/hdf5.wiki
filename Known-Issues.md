@@ -221,6 +221,16 @@ Version 4.1.5 or above is necessary to pass all tests.
 | OpenBSD 7.4 | 4.1.4 |
 | Ubuntu Preview | 4.1.6 |
 
+`MPI_TEST_t_filters_parallel` test fails when np=1.
+
+```
+MPI_TEST_H5_f90_ph5_f90_hyperslab_by_chunk 
+MPI_TEST_H5_f90_ph5_f90_hyperslab_by_pattern
+MPI_TEST_H5_ph5_hyperslab_by_chunk
+MPI_TEST_H5_ph5_hyperslab_by_pattern
+```
+tests fail without --oversubscribe on GHA.
+
 # MPICH
 
 4.2 or above is necessary for all tests to pass.
