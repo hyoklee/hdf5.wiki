@@ -20,6 +20,7 @@ amd64 is default.
 
 OpenBSD (obsd) is default.
 
+* alp: alpine
 * cent: CentOS
 * cyg: Cygwin
 * deb: Debian
