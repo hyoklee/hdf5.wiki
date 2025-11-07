@@ -20,6 +20,7 @@ amd64 is default.
 
 OpenBSD (obsd) is default.
 
+* alp: alpine
 * cent: CentOS
 * cyg: Cygwin
 * deb: Debian
@@ -88,6 +89,7 @@ gcc/gfortran or clang (mac) or MSVC (win) is default.
 ## compiler
 
 * dw = developer warnings
+* mc = memchecker
 * o4 = -O4 for clang
 * s_l = sanitizer leak
 * s_a = sanitizer address
