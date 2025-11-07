@@ -114,11 +114,12 @@ gcc/gfortran or clang (mac) or MSVC (win) is default.
 
 ## parallel
 
+* cc = concurrency
 * pt = parallel tools
 
 ## API
 
-* h = high level
+* -h = high level (default is ON)
 * mp = map api (VOL)
 * nr = new reference (dimension map)
 * da = debug apis

@@ -8,7 +8,7 @@
 
 # Parallel
 
-Build fails.
+Build fails. This is same for IOR.
 
 ```
 In file included from /home/runner/work/netcdf-c/netcdf-c/hdf5-install/include/H5public.h:51,
