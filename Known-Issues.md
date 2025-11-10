@@ -1,6 +1,7 @@
 # Fortran Standard
 
-F2003 is required for HDF5-2.x.
+[Fortran2003](https://gcc.gnu.org/wiki/Fortran2003Status) is required for HDF5-2.x.
+Most features are available in gcc-4.5 but gcc-8 is the safest.
 
 # Building HDF5 Fortran Examples
 
