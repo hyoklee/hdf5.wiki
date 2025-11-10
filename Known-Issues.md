@@ -1,3 +1,7 @@
+# Fortran Standard
+
+F2003 is required for HDF5-2.x.
+
 # Building HDF5 Fortran Examples
 
 ```
