@@ -11,6 +11,7 @@ HDF5_BUILD_STATIC_TOOLS=ON, BUILD_STATIC_EXECS=ON
 
 [Fortran2003](https://gcc.gnu.org/wiki/Fortran2003Status) is required for HDF5-2.x.
 Most features are available in gcc-4.5 but gcc-8 is the safest.
+gfortran-4.5 won't work on CentOS-7.
 
 # Building HDF5 Fortran Examples
 
