@@ -1,3 +1,12 @@
+# Static Build
+
+Testing static-only library build with static tools fails with these options:
+
+```
+HDF5_ONLY_SHARED_LIBS=OFF, BUILD_STATIC_LIBS=ON, BUILD_SHARED_LIBS=OFF,
+HDF5_BUILD_STATIC_TOOLS=ON, BUILD_STATIC_EXECS=ON
+```
+
 # Fortran Standard
 
 [Fortran2003](https://gcc.gnu.org/wiki/Fortran2003Status) is required for HDF5-2.x.
