@@ -88,6 +88,8 @@ gcc/gfortran or clang (mac) or MSVC (win) is default.
 
 ## compiler
 
+* as = asserts
+* aw = all warnings
 * dw = developer warnings
 * mc = memchecker
 * o4 = -O4 for clang
