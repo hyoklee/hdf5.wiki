@@ -91,6 +91,7 @@ gcc/gfortran or clang (mac) or MSVC (win) is default.
 * as = asserts
 * aw = all warnings
 * dw = developer warnings
+* gcf = guard:cf
 * mc = memchecker
 * o4 = -O4 for clang
 * s_l = sanitizer leak
