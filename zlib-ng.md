@@ -1,6 +1,6 @@
 # 2.3.3
 
-It works as is with CMakeFilters.cmake [patch](bda6cb84c11f2445eca4149e695767b432daf856).
+It works as is with CMakeFilters.cmake [patch](https://github.com/hyoklee/hdf5/commit/bda6cb84c11f2445eca4149e695767b432daf856).
 
 # 2.2.4
 
