@@ -111,6 +111,7 @@ gcc/gfortran or clang (mac) or MSVC (win) is default.
 * ae: libaec
 * sz: szip
 * zl: zlib
+* zln: zlib-ng
 
 ## data conversion
 
