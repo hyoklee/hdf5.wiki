@@ -2,7 +2,7 @@
 
 Why `MPI_TEST_t_bigio` hit the 1200 s ctest timeout in the `mac hk ninja clang j ompi ts` workflow on `macos-latest`, how the cause was isolated, and what fixed it. Investigated 2026-11-06.
 
-Related: failing run [hyoklee/actions#42244835568](https://github.com/hyoklee/actions/actions/runs/42244835568), diagnostic matrix [hyoklee/actions#42272173622](https://github.com/hyoklee/actions/actions/runs/42272173622), fix [hyoklee/actions@9ba142ae](https://github.com/hyoklee/actions/commit/9ba142ae).
+Related: failing run [hyoklee/actions#42244835568](https://github.com/hyoklee/actions/actions/runs/42244835568), diagnostic matrix [hyoklee/actions#42272173622](https://github.com/hyoklee/actions/actions/runs/42272173622), fix [hyoklee/actions@9ba142ae](https://github.com/hyoklee/actions/commit/9ba142ae), passing run with the fix [hyoklee/actions#42275594464](https://github.com/hyoklee/actions/actions/runs/42275594464).
 
 ## Summary
 
@@ -11,7 +11,7 @@ Related: failing run [hyoklee/actions#42244835568](https://github.com/hyoklee/ac
 - The HDF5 library version does not matter. The pre-split library (748365323, before `5479cd2426a` "Split large independent MPI-IO transfers on pre-MPI-4 libraries") hangs the same way, so that commit is not involved.
 - `HDF5_ENABLE_THREADSAFE` does not matter.
 - Linux is unaffected. Ubuntu 24.04 with OpenMPI 4.1.6 passes t_bigio with 3 ranks under both ompio (64 s) and ROMIO (15 s).
-- Fix: run the test step with `OMPI_MCA_io: romio341`. 3 ranks under ROMIO pass on macOS.
+- Fix: run the test step with `OMPI_MCA_io: romio341`. With it, the full workflow passes: 3277 of 3277 tests in 608 s, with t_bigio taking 16 s at 3 ranks.
 
 ## Environment
 
